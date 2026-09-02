@@ -1,0 +1,32 @@
+:root {
+  --blue: #2323a8;
+  --blue-dark: #1a1a80;
+  --blue-light: #e8e8f8;
+  --gold: #f5a623;
+  --white: #fff;
+  --gray: #f4f6fb;
+  --text: #222;
+  --subtext: #555;
+  --border: #dde2f0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  color: var(--text);
+  background: #ebe8e8;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
