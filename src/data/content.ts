@@ -184,7 +184,7 @@ export const teamTabs: TeamTab[] = [
       { name: 'Tania Tibby', role: 'Broking Associate', phone: '(876) 618-5612 ext: 1017', email: 'a.brown@jacitadel.com' },
       { name: 'Jamila Stewart', role: 'Broking Associate', phone: '(876) 618-5612 ext: 1007', email: 'a.brown@jacitadel.com' },
       { name: 'Ingrid Taylor', role: 'HR Officer', phone: '(876) 618-5612 ext: 1020', email: 'a.brown@jacitadel.com' },
-      { name: 'Vanessa Riley', role: 'HR Officer', phone: '(876) 618-5612 ext: 1015', email: 'a.brown@jacitadel.com' },
+      { name: 'Vanessa Riley', role: 'Broker Manager', phone: '(876) 618-5612 ext: 1015', email: 'a.brown@jacitadel.com' },
       { name: 'David Baugh', role: 'Managing Director', phone: '(876) 618-5612 ext: 1001', email: 'a.brown@jacitadel.com' },
       { name: 'Michael Baugh', role: 'Marketing/Sales Director', phone: '(876) 618-5612', email: 'a.brown@jacitadel.com' },
       { name: 'Dermoth Haughton', role: 'Financial Controller', phone: '(876) 618-5612 ext: 1012', email: 'a.brown@jacitadel.com' },
