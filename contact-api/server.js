@@ -9,7 +9,7 @@ const {
   MAILGUN_API_KEY,
   MAILGUN_DOMAIN,
   MAILGUN_API_URL = 'https://api.mailgun.net',
-  CONTACT_TO = 'service@jacitadel.com',
+  CONTACT_TO = 'info@jacitadel.com',
   CONTACT_FROM,
   TURNSTILE_SECRET_KEY,
 } = process.env;
